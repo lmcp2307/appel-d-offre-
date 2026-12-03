@@ -162,3 +162,13 @@ nav {
   background-color: #003096;
   color: #419bc5;
 }
+
+.titre {
+    text-align: left;
+    font-size: 1em;
+    color: rgb(245, 245, 245);
+    text-shadow: 0.50em 0.50em 0.50em rgba(10, 20, 163, 0.705);
+    background-image: none;
+    background-color: transparent;
+
+}
